@@ -1,0 +1,101 @@
+{
+  "records": [
+    {
+      "id": "r1",
+      "date": "2026.10.15",
+      "hospital": "서울중앙가상병원",
+      "department": "내과",
+      "status": "진료 완료",
+      "diagnosis": "급성 인두염",
+      "diagnosisSimple": "목이 붓고 아플 때 나타날 수 있는 증상에 대한 설명입니다.",
+      "diagnosisEn": "Sore throat / throat inflammation (reference only)",
+      "doctorNote": "충분히 쉬고, 처방받은 복약 안내를 확인하세요.",
+      "prescription": "해열진통제, 목 관리 안내",
+      "consultationCost": 52000,
+      "pharmacyCost": 18500
+    },
+    {
+      "id": "r2",
+      "date": "2026.09.28",
+      "hospital": "강남가상의원",
+      "department": "가정의학과",
+      "status": "진료 완료",
+      "diagnosis": "계절성 비염",
+      "diagnosisSimple": "코가 막히거나 재채기가 나타날 수 있는 증상입니다.",
+      "diagnosisEn": "Seasonal rhinitis (reference only)",
+      "doctorNote": "생활 관리 방법과 처방 안내를 확인하세요.",
+      "prescription": "알레르기 증상 관련 처방",
+      "consultationCost": 45000,
+      "pharmacyCost": 12000
+    },
+    {
+      "id": "r3",
+      "date": "2026.08.12",
+      "hospital": "한빛가상병원",
+      "department": "피부과",
+      "status": "진료 완료",
+      "diagnosis": "피부 자극",
+      "diagnosisSimple": "피부가 예민해져 붉어지거나 가려울 수 있는 상태입니다.",
+      "diagnosisEn": "Skin irritation (reference only)",
+      "doctorNote": "안내된 관리 방법을 참고하세요.",
+      "prescription": "피부 관리 관련 처방",
+      "consultationCost": 38000,
+      "pharmacyCost": 9000
+    }
+  ],
+  "emptyRecords": [],
+  "glossary": [
+    {
+      "id": "g1",
+      "term": "조제비",
+      "simple": "약국에서 처방전에 따라 약을 준비할 때 발생하는 비용입니다.",
+      "english": "Dispensing fee (pharmacy service cost)"
+    },
+    {
+      "id": "g2",
+      "term": "처방전",
+      "simple": "의료진이 약의 종류와 사용 방법 등을 안내하는 문서입니다.",
+      "english": "Prescription"
+    },
+    {
+      "id": "g3",
+      "term": "진료비",
+      "simple": "병원에서 진료를 받을 때 발생하는 비용입니다.",
+      "english": "Medical consultation fee"
+    }
+  ],
+  "medicines": [
+    {
+      "id": "m1",
+      "name": "복약 안내 A",
+      "date": "2026.10.15",
+      "schedule": "아침 · 저녁",
+      "description": "처방받은 약의 상세 복약 방법은 실제 약봉투 또는 의료진의 안내를 확인하세요.",
+      "linkedRecordId": "r1"
+    },
+    {
+      "id": "m2",
+      "name": "복약 안내 B",
+      "date": "2026.09.28",
+      "schedule": "처방 안내 확인",
+      "description": "복약 시간과 횟수는 처방전 및 약사 안내를 우선 확인하세요.",
+      "linkedRecordId": "r2"
+    }
+  ],
+  "plans": [
+    {
+      "id": "p1",
+      "name": "예시 일정 A",
+      "time": "09:00",
+      "note": "수업 시연용 가상 일정",
+      "completedOn": ""
+    },
+    {
+      "id": "1822410b-1fdf-4909-971c-6d1a59fbc0d1",
+      "name": "테스트 A",
+      "time": "18:00",
+      "note": "기말 프로젝트 시연",
+      "completedOn": "2026-12-18"
+    }
+  ]
+}

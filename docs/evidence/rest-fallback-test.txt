@@ -1,0 +1,14 @@
+PASS GET /records => 200
+PASS GET /emptyRecords => 200
+PASS GET /glossary => 200
+PASS GET /medicines => 200
+PASS GET /intentionallyMissingRecords => 404
+PASS GET /plans => 200
+PASS POST /plans => 400
+PASS POST /plans => 201
+PASS GET /plans/22a0f2e5-d6c8-4c2f-bd29-88c297cc5e10 => 200
+PASS PATCH /plans/22a0f2e5-d6c8-4c2f-bd29-88c297cc5e10 => 200
+PASS DELETE /plans/22a0f2e5-d6c8-4c2f-bd29-88c297cc5e10 => 204
+PASS GET /plans/22a0f2e5-d6c8-4c2f-bd29-88c297cc5e10 => 404
+PASS GET /plans => 200
+PASS isolated DB persistence and restoration
